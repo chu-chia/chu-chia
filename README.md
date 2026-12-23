@@ -12,7 +12,7 @@
 
 北商資管系學生。喜歡把想法做成能每天用的東西：從 AR 眼鏡工作台、iPhone 智慧助理，到騎車用的車隊定位系統。軟體、硬體都碰，也在研究中心參與團隊後端開發。
 
-- 正在做：AR 空間工作台、Jarvis 智慧助理
+- 正在做：AR 空間工作台、Free Ride 騎車遊戲
 - 興趣：騎重機、做影片、ESP32 小玩具
 
 ### 技術
@@ -59,18 +59,18 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://school-food-map.netlify.app/"><img src="assets/food-map.jpg" alt="北商周邊美食地圖"></a>
+      <a href="https://chu-chia.github.io/school-food-map/"><img src="assets/food-map.jpg" alt="北商周邊美食地圖"></a>
       <h4>北商周邊美食地圖</h4>
       <p>北商附近 926 間店家的 3D 互動地圖：營業中篩選、步行路線，選不出來就轉盤決定。</p>
       <p><code>React 19</code> <code>MapLibre GL</code> <code>TypeScript</code> <code>OSM</code></p>
-      <a href="https://school-food-map.netlify.app/">線上試用</a>
+      <a href="https://github.com/chu-chia/school-food-map">Repo</a> · <a href="https://chu-chia.github.io/school-food-map/">線上試用</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://chu-chia.github.io"><img src="assets/blockblast.jpg" alt="Block Blast 自動遊玩"></a>
+      <a href="https://github.com/chu-chia/block-blast-bot"><img src="assets/blockblast.jpg" alt="Block Blast 自動遊玩"></a>
       <h4>Block Blast Bot</h4>
-      <p>截圖辨識盤面，bitboard＋beam search 算最佳放法再自動拖曳。不用 AI 模型，最高分超過 235 萬。</p>
+      <p>截圖辨識盤面，bitboard＋beam search 算最佳放法再自動拖曳。不用 AI 模型，Android 長時間掛機最高 9 億分。</p>
       <p><code>Python</code> <code>OpenCV</code> <code>Beam Search</code> <code>ADB</code></p>
-      <a href="https://chu-chia.github.io">作品集介紹</a>
+      <a href="https://github.com/chu-chia/block-blast-bot">Repo</a>
     </td>
   </tr>
   <tr>
@@ -82,6 +82,15 @@
       <a href="https://github.com/chu-chia/wealth-report">Repo</a> · <a href="https://chu-chia.github.io/wealth-report/">說明網頁</a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://chu-chia.github.io/spacex-orbit/"><img src="assets/spacex-crowd.jpg" alt="SpaceX 如何佔領地球軌道"></a>
+      <h4>SpaceX 如何佔領地球軌道</h4>
+      <p>DBMS 期末專題（組長）：四個公開來源、79,706 份文件，用 13 支 MQL 分析火箭回收與太空擁擠。</p>
+      <p><code>MongoDB</code> <code>MQL</code> <code>Python</code> <code>Three.js</code></p>
+      <a href="https://github.com/chu-chia/spacex-orbit">Repo</a> · <a href="https://chu-chia.github.io/spacex-orbit/">說明網頁</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h4>更多作品</h4>
       <ul>
         <li><b>AR 空間工作台</b>：超寬虛擬螢幕放進 AR 眼鏡，手勢搬視窗</li>
